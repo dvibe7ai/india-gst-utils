@@ -26,3 +26,19 @@ console.log(result);
 // { taxableValue: 10000, cgst: 900, sgst: 900, igst: 0, totalTax: 1800, grandTotal: 11800, supplyType: "INTRA_STATE" }
 
 console.log(isValidGSTINFormat("27AABCU9603R1ZM")); // true
+```
+
+## Live Reference & Free Tools
+
+- **Developer State Code Reference:** [India GST State Codes Reference](https://dvibe7ai.github.io/india-gst-utils/)
+- **Web GST Calculator:** [InvoiceBill.org GST Calculator](https://invoicebill.org/calculator)
+- **Browser Extension:** [InvoiceBill: India GST Calculator FY 2026-27 (Chrome Web Store)](https://chromewebstore.google.com/detail/ianbeibagmeamfdlngigofagikmifcon)
+- **Rule 46 Checklist:** [CGST Rule 46 GST Invoice Format Guide](https://invoicebill.org/gst-invoice-format-india)
+
+## Disclaimer
+
+This library is a formatting and mathematical utility provided for developer reference only. Always verify applicable tax slabs, notifications, and filing requirements against official CBIC / GST Portal rules or with a qualified Chartered Accountant.
+
+## License
+
+MIT
