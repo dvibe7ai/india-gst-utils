@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India GST State Codes (01 to 38) &amp; Developer Tax Reference</title>
+  <meta name="description" content="Complete active Indian GST state code directory, GSTIN structure breakdown, and JavaScript CGST/SGST/IGST calculation reference for developers." />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 0 auto; padding: 24px 16px; line-height: 1.6; color: #111827; }
+    h1, h2 { color: #0f172a; }
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 15px; }
+    th, td { border: 1px solid #e5e7eb; padding: 10px 12px; text-align: left; }
+    th { background: #f8fafc; }
+    code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 14px; }
+    .box { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin: 20px 0; }
+    a { color: #1d4ed8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid #e5e7eb; font-size: 13px; color: #4b5563; }
+  </style>
+</head>
+<body>
+  <h1>India GST State Codes &amp; Developer Reference</h1>
+  <p>
+    Every 15-character Indian GSTIN begins with a two-digit state or union territory code. Comparing the supplier state code against the buyer Place of Supply determines whether an invoice charges intra-state <strong>CGST + SGST</strong> or inter-state <strong>IGST</strong>.
+  </p>
+
+  <div class="box">
+    <strong>Free Browser Tools for Quick Verification:</strong>
+    <ul>
+      <li>Generate Rule 46 compliant PDFs locally in your browser with <a href="https://invoicebill.org/">InvoiceBill.org Free GST Invoice Generator</a>.</li>
+      <li>Run inclusive or exclusive tax splits on the <a href="https://invoicebill.org/calculator">India GST Calculator</a> or install the <a href="https://chromewebstore.google.com/detail/ianbeibagmeamfdlngigofagikmifcon">InvoiceBill India GST Calculator Chrome Extension</a>.</li>
+      <li>Review all 16 mandatory invoice fields in the <a href="https://invoicebill.org/gst-invoice-format-india">CGST Rule 46 GST Invoice Format Guide</a>.</li>
+      <li>Inspect or reuse the JavaScript helpers on <a href="https://github.com/dvibe7ai/india-gst-utils">GitHub (dvibe7ai/india-gst-utils)</a>.</li>
+    </ul>
+  </div>
+
+  <h2>Active GST State Code Directory</h2>
+  <p>
+    Note: Code <code>25</code> (formerly Daman and Diu) was discontinued after merging into Code <code>26</code>, and Code <code>28</code> (pre-bifurcation Andhra Pradesh) was replaced by Code <code>37</code> (Andhra Pradesh) and Code <code>36</code> (Telangana).
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Code</th>
+        <th>State / Union Territory</th>
+        <th>Code</th>
+        <th>State / Union Territory</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>01</td><td>Jammu and Kashmir</td><td>20</td><td>Jharkhand</td></tr>
+      <tr><td>02</td><td>Himachal Pradesh</td><td>21</td><td>Odisha</td></tr>
+      <tr><td>03</td><td>Punjab</td><td>22</td><td>Chhattisgarh</td></tr>
+      <tr><td>04</td><td>Chandigarh</td><td>23</td><td>Madhya Pradesh</td></tr>
+      <tr><td>05</td><td>Uttarakhand</td><td>24</td><td>Gujarat</td></tr>
+      <tr><td>06</td><td>Haryana</td><td>26</td><td>Dadra and Nagar Haveli and Daman and Diu</td></tr>
+      <tr><td>07</td><td>Delhi</td><td>27</td><td>Maharashtra</td></tr>
+      <tr><td>08</td><td>Rajasthan</td><td>29</td><td>Karnataka</td></tr>
+      <tr><td>09</td><td>Uttar Pradesh</td><td>30</td><td>Goa</td></tr>
+      <tr><td>10</td><td>Bihar</td><td>31</td><td>Lakshadweep</td></tr>
+      <tr><td>11</td><td>Sikkim</td><td>32</td><td>Kerala</td></tr>
+      <tr><td>12</td><td>Arunachal Pradesh</td><td>33</td><td>Tamil Nadu</td></tr>
+      <tr><td>13</td><td>Nagaland</td><td>34</td><td>Puducherry</td></tr>
+      <tr><td>14</td><td>Manipur</td><td>35</td><td>Andaman and Nicobar Islands</td></tr>
+      <tr><td>15</td><td>Mizoram</td><td>36</td><td>Telangana</td></tr>
+      <tr><td>16</td><td>Tripura</td><td>37</td><td>Andhra Pradesh</td></tr>
+      <tr><td>17</td><td>Meghalaya</td><td>38</td><td>Ladakh</td></tr>
+      <tr><td>18</td><td>Assam</td><td>97</td><td>Other Territory</td></tr>
+      <tr><td>19</td><td>West Bengal</td><td>99</td><td>Centre Jurisdiction</td></tr>
+    </tbody>
+  </table>
+
+  <h2>15-Digit GSTIN Structure</h2>
+  <ul>
+    <li><strong>Digits 1 to 2:</strong> GST State Code (from the table above)</li>
+    <li><strong>Digits 3 to 12:</strong> 10-character PAN of the taxpayer</li>
+    <li><strong>Digit 13:</strong> Entity registration count within that state</li>
+    <li><strong>Digit 14:</strong> Default letter <code>Z</code></li>
+    <li><strong>Digit 15:</strong> Alphanumeric checksum digit</li>
+  </ul>
+
+  <footer>
+    Maintained as an open-source reference alongside <a href="https://invoicebill.org/">InvoiceBill.org</a>. Provided for informational and technical reference only; always confirm current rules with official CBIC notifications or a qualified tax advisor.
+  </footer>
+</body>
+</html>
